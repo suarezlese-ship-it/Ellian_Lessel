@@ -1,4 +1,6 @@
 # Ellian Lessel — sitio oficial
 
-Sitio estático trilingüe (ES · EN · PT) publicado con GitHub Pages.
-Las páginas se generan con `python3 _fuente/build.py <carpeta>` a partir de los textos de `_fuente/`.
+Dirección principal: https://ellian-lessel.netlify.app/ (Netlify, se actualiza con cada cambio en main).
+Respaldo: https://suarezlese-ship-it.github.io/Ellian_Lessel/ (GitHub Pages).
+
+Sitio estático trilingüe (ES · EN · PT). Las páginas se generan con `_fuente/build.py`.

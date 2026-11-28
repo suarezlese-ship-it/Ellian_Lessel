@@ -12,7 +12,7 @@ import refs as REFS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'out')
-BASE = 'https://suarezlese-ship-it.github.io/Ellian_Lessel/'
+BASE = 'https://ellian-lessel.netlify.app/'
 POSTS = {'es': POSTS_ES, 'en': POSTS_EN, 'pt': POSTS_PT}
 DATE = {'bienvenida': '2026-11-15', 'mitos': '2026-11-15', 'tablero': '2026-11-15', 'civilizaciones': '2026-11-15'}
 ORDER = ['bienvenida', 'mitos', 'tablero', 'civilizaciones']
@@ -201,7 +201,7 @@ def main():
         build_blog_index(lang); urls.append(BLOG_PATH[lang])
         for p in POSTS[lang]: build_post(lang, p); urls.append(BLOG_PATH[lang] + p['slug'] + '.html')
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-         ''.join(f'  <url><loc>{BASE}{u}</loc><lastmod>2026-11-15</lastmod></url>\n' for u in urls) + '</urlset>\n'
+         ''.join(f'  <url><loc>{BASE}{u}</loc><lastmod>2026-11-28</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
     open(os.path.join(OUT, '.nojekyll'), 'w').write('')

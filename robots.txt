@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://suarezlese-ship-it.github.io/Ellian_Lessel/sitemap.xml
+Sitemap: https://ellian-lessel.netlify.app/sitemap.xml
